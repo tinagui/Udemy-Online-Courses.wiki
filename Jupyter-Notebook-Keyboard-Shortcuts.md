@@ -1,4 +1,3 @@
-## Keyboard shortcuts
 Reference: https://gist.github.com/kidpixo/f4318f8c8143adee5b40
 
 The IPython Notebook has two different keyboard input modes. **Edit mode** allows you to type code/text into a cell and is indicated by a green cell border. **Command mode** binds the keyboard to notebook level actions and is indicated by a grey cell border.
