@@ -1,5 +1,5 @@
-*Course Introduction
-*Environment Set-Up
-*Jupyter Overview
-*Python Crash Course
-*Python for Data Analysis - Numpy
+* Course Introduction
+* Environment Set-Up
+* Jupyter Overview
+* Python Crash Course
+* Python for Data Analysis - Numpy
